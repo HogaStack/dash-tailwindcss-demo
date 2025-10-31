@@ -1,0 +1,1 @@
+dash-tailwindcss-plugin>=0.1.4
